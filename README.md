@@ -3,6 +3,7 @@
 # Eric Hanbit Lee
 ### `21bitt` · first line of defense
 
+**IT TAC Support Tier I** · Little Rock, AR - Dec 2026
 **Network Engineer Intern @ [AECC](https://www.aecc.com/)** · Little Rock, AR - Finished Oct 2026  
 Associate degree in Information Technology, cybersecurity focus · Highest Honors (4.0)
 
@@ -86,7 +87,7 @@ I graduated from [UA-PTC](https://www.uaptc.edu/) in 2026 with an **Associate de
 | **[Log4Shell lab] [https://github.com/21bitt/SOC-Lab_Docker-Log4Shell/]* | Detection lab for watching Log4Shell land in telemetry |
 | **[LoRa mesh](https://mesh.uaptcstudents.com)** | Award-winning campus LoRa mesh — off-grid comms, student-built. [Live map](https://mesh.uaptcstudents.com) |
 | **[LetsDefend SIEM reports](https://github.com/21bitt?tab=projects)* | 40+ SOC simulation write-ups — alert → investigation → close |
-| **[Mad Hat security portfolio](https://github.com/21bitt/Security-Portfolio)** | Four finished Azure write-ups: resource naming and a subscription policy whose effect was Audit (records) rather than Deny (blocks); an Entra app registration with a client secret, an app Owner, an API permission and scope, a redirect, and a saved OAuth approval that survives a password reset; an access review with the portal IAM export, Azure CLI, Resource Graph, and PIM, including an orphaned role assignment stored on an object ID; and a pre-production review of an Azure Function against the production app, with a public blob container, no managed identity, a region mismatch, and unrestricted inbound versus a deny rule. |
+| **[Mad Hat security portfolio](https://github.com/21bitt/Security-Portfolio)** | Eight finished Azure write-ups: resource naming and a subscription policy whose effect was Audit (records) rather than Deny (blocks); an Entra app registration with a client secret, an app Owner, an API permission and scope, a redirect, and a saved OAuth approval that survives a password reset; an access review with the portal IAM export, Azure CLI, Resource Graph, and PIM, including an orphaned role assignment stored on an object ID; and a pre-production review of an Azure Function against the production app, with a public blob container, no managed identity, a region mismatch, and unrestricted inbound versus a deny rule. |
 
 ---
 
