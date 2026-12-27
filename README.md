@@ -9,7 +9,7 @@
 
 Associate degree in Information Technology, cybersecurity focus · Highest Honors (4.0)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric_Hanbit_Lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eric-hanbit-lee-822a24346/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric_Hanbit_Lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eric-hanbit-lee/)
 [![GitHub](https://img.shields.io/badge/GitHub-21bitt-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/21bitt)
 ![TryHackMe](https://img.shields.io/badge/TryHackMe-Top_2%25_Global-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
 [![Security+](https://img.shields.io/badge/CompTIA-Security%2B-E21E26?style=for-the-badge)](https://www.comptia.org/certifications/security)
@@ -87,10 +87,10 @@ I'm currently aiming for a SOC seat: triage the alert, chase the actor, write it
 
 | Project | What it is |
 | :--- | :--- |
-| **[Wazuh + Domain Controller lab](https://github.com/21bitt/SOC-Lab)* | Homelab: Wazuh SIEM wired up to a Windows domain controller |
-| **[Log4Shell lab](https://github.com/21bitt/SOC-Lab_Docker-Log4Shell/)* | Detection lab for watching Log4Shell land in telemetry |
+| **[Wazuh + Domain Controller lab](https://github.com/21bitt/SOC-Lab)** | Homelab: Wazuh SIEM wired up to a Windows domain controller |
+| **[Log4Shell lab](https://github.com/21bitt/SOC-Lab_Docker-Log4Shell/)** | Detection lab for watching Log4Shell land in telemetry |
 | **[LoRa mesh](https://mesh.uaptcstudents.com)** | Award-winning campus LoRa mesh — off-grid comms, student-built. [Live map](https://mesh.uaptcstudents.com) |
-| **[LetsDefend SIEM reports](https://github.com/21bitt?tab=projects)* | 40+ SOC simulation write-ups — alert → investigation → close |
+| **[LetsDefend SIEM reports](https://github.com/21bitt?tab=projects)** | 40+ SOC simulation write-ups — alert → investigation → close |
 | **[Mad Hat security portfolio](https://github.com/21bitt/Security-Portfolio)** | Eight finished Azure write-ups: resource naming and a subscription policy whose effect was Audit (records) rather than Deny (blocks); an Entra app registration with a client secret, an app Owner, an API permission and scope, a redirect, and a saved OAuth approval that survives a password reset; an access review with the portal IAM export, Azure CLI, Resource Graph, and PIM, including an orphaned role assignment stored on an object ID; and a pre-production review of an Azure Function against the production app, with a public blob container, no managed identity, a region mismatch, and unrestricted inbound versus a deny rule. |
 
 ---
