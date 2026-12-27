@@ -25,7 +25,7 @@ I used to keep technology at arm's length and my digital footprint as small as p
 
 I graduated from [UA-PTC](https://www.uaptc.edu/) in 2026 with an **Associate degree in Information Technology**, cybersecurity focus, **Highest Honors (4.0 GPA)**. I have recently finished **Network Engineer Intern** at [Arkansas Electric Cooperative Corporation](https://www.aecc.com/) (AECC), and currently supporting over 3000 associates at [Simmons Bank](https://www.simmonsbank.com) as IT TAC Support Tier I. 
 
-I'm currently aiming for a SOC seat: triage the alert, chase the actor, write it up. Point of contact for **DEF CON Group 501**. Bilingual in Korean and English.
+I'm currently based in Little Rock, AR and aiming for a SOC seat: triage the alert, chase the actor, write it up. Point of contact for **DEF CON Group 501**. Bilingual in Korean and English.
 
 ---
 
