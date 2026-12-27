@@ -1,7 +1,7 @@
 <div align="center">
 
 # Eric Hanbit Lee
-### `21bitt` · first line of defense
+### `21BITT` · first line of defense
 
 **IT TAC Support Tier I** @ [Simmons Bank](https://www.simmonsbank.com/)· Little Rock, AR - Dec 2026
 
