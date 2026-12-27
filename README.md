@@ -3,7 +3,8 @@
 # Eric Hanbit Lee
 ### `21bitt` · first line of defense
 
-**IT TAC Support Tier I** · Little Rock, AR - Dec 2026
+**IT TAC Support Tier I** · Little Rock, AR - Dec 2026**
+
 **Network Engineer Intern @ [AECC](https://www.aecc.com/)** · Little Rock, AR - Finished Oct 2026  
 Associate degree in Information Technology, cybersecurity focus · Highest Honors (4.0)
 
