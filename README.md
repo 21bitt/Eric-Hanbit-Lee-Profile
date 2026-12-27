@@ -3,9 +3,10 @@
 # Eric Hanbit Lee
 ### `21bitt` · first line of defense
 
-**IT TAC Support Tier I** @ [Simmons Bank](https://www.simmonsbank.com/)· Little Rock, AR - Dec 2026**
+**IT TAC Support Tier I** @ [Simmons Bank](https://www.simmonsbank.com/)· Little Rock, AR - Dec 2026
 
 **Network Engineer Intern @ [AECC](https://www.aecc.com/)** · Little Rock, AR - Finished Oct 2026  
+
 Associate degree in Information Technology, cybersecurity focus · Highest Honors (4.0)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Eric_Hanbit_Lee-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eric-hanbit-lee-822a24346/)
